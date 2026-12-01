@@ -16,6 +16,7 @@
 - Features: ~50 attributes (patient demographics, vitals, diagnoses, procedures, medications, hospital identifiers, admission details)  
 - Description: Longitudinal, multi-hospital electronic health record data. Useful for temporal modeling, feature engineering for clinical events, and evaluating imbalanced/multi-class methods. Check de-identification and use policies before sharing.  
 - Source: https://archive.ics.uci.edu/dataset/296/diabetes+130-us+hospitals+for+years+1999-2008
+- **Not stored in the repository (19 MB).** Download it with `python datasets/download_big.py`; it is saved as `datasets/big/diabetic_data.csv`.
 
 ---
 
